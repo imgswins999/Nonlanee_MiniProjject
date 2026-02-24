@@ -1,0 +1,70 @@
+body {
+    background-color: whitesmoke;
+    transition: all 0.2s ease-in;
+    color: rgb(35, 35, 35);
+    margin: 0;
+}
+
+body.dark-mode {
+    background-color: rgb(35, 35, 35);
+    color: whitesmoke;
+}
+
+.btn-darkmode {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: right;
+    margin-top: 10px;
+    margin-right: 10px;
+
+}
+
+.toggle-darkmode {
+    width: 10rem;
+    height: 3rem;
+    border-radius: 50px;
+    font-size: 16px;
+    padding: 10px;
+
+}
+
+.myInfomations {
+    background-color: rgb(34, 65, 117);
+    padding: 20px;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.myProfile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    img {
+        border: solid 2px black;
+    }
+}
+
+.myProsonal {
+    font-size: 25px;
+    border-right: solid 1px;
+    padding-right: 20px;
+}
+
+.myEducation {
+    font-size: 25px;
+    margin-left: 20px;
+}
+
+.high-vocational,
+.vocational {
+    p,h3 {
+        margin: 0;
+    }
+
+    margin-bottom: 20px;
+}

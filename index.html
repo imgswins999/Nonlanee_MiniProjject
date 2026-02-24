@@ -3,22 +3,64 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <link rel="stylesheet" href="app.css" />
+    <title>My Mini-Project</title>
   </head>
   <body>
-    <h1>โปรแกรมแปลงหน่วยอุณหภูมิ</h1>
-    <input type="text" id="inputValue"/>
-    <button
-      onclick="convertCelsiusValue(document.getElementById('inputValue').value)"
-      id="toCelsius">
-      To Celsius
-    </button>
-    <button
-      onclick="convertFahrenheitValue(document.getElementById('inputValue').value)"
-      id="toFahrenheit">
-      To Fahrenheit
-    </button>
-    <h1 id="reusltConvert"></h1>
+    <div class="btn-darkmode">
+      <button
+        id="toggle-darkmode"
+        onclick="toggleDarkmode()"
+        class="toggle-darkmode"
+      >
+        DARK MODE
+      </button>
+    </div>
+
+    <div class="myProfile">
+      <img
+        src="https://maubanhkem.com/wp-content/uploads/2025/11/anh-furina-meme.jpg"
+        alt="furina-iamge"
+        width="300px"
+        height="300px"
+        style="border-radius: 50%"
+      />
+      <h1>Welcome Hello My name's NONLANEE UPPAKHUT</h1>
+    </div>
+    <div class="myInfomations">
+      <img
+        src="https://images6.alphacoders.com/135/thumbbig-1353124.webp"
+        alt="furina"
+        style="border-radius: 20px; margin-right: 20px"
+      />
+      <div class="myProsonal">
+        <h1>PROFILE</h1>
+        <div class="name">Name : Nonlanee Uppakhut</div>
+        <div class="myNickname">Nickname : Chompoo</div>
+        <div class="myAge">Age : 20 years</div>
+        <div class="myPhonNumber">Phone : 090-209-5600</div>
+        <div class="myFacebook">Facebook : Nanonnee PNln</div>
+        <div class="myEmail">E-mail : Nonlanee231@gmail.com</div>
+      </div>
+      <div class="myEducation">
+        <h1>EDUCATION</h1>
+        <div class="high-vocational">
+          <h3>2024 - 2026</h3>
+          <p style="text-indent: 50px">
+            High Vocational Certificate Eastern Technological College Chonburi (
+            GPA:4.00 )
+          </p>
+        </div>
+        <div class="vocational">
+          <h3>2021 - 2023</h3>
+          <p style="text-indent: 50px">
+            Vocational Certificate Eastern Technological College Chonburi (
+            GPA:3.97 )
+          </p>
+        </div>
+      </div>
+    </div>
+
     <script src="app.js"></script>
   </body>
 </html>
